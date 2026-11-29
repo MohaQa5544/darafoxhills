@@ -1,0 +1,3897 @@
+{
+  "meta": {
+    "title": "فهرس مؤشرات تقارير الإنجازات الربعية — الإدارة العامة للأوقاف",
+    "version": "0.1",
+    "date": "2026-11-29",
+    "source_reports": [
+      "تقرير الإنجازات — الربع الأول 2026 (16 صفحة).",
+      "تقرير الإنجازات — الربع الثاني 2026، الإصدار 5 (15 صفحة).",
+      "تقرير الإنجازات — الربع الثالث 2026 مقارنة بـ 2025، الإصدار 17 (15 صفحة)."
+    ],
+    "value_keys": {
+      "2026Q1": "الربع الأول 2026",
+      "2026Q2": "الربع الثاني 2026",
+      "2026Q3": "الربع الثالث 2026",
+      "2025Q3": "الربع الثالث 2025 (أساس من تقرير الربع الثالث 2026)"
+    },
+    "source_types": {
+      "A": {
+        "label": "آلي",
+        "desc": "يُسحب من نظام المصدر دون تدخل (في المرحلة الأولى: من قالب التغذية المستخرج من النظام)"
+      },
+      "S": {
+        "label": "شبه آلي",
+        "desc": "يُستورد من كشف أو تقرير أو سجل إلكتروني يرفعه القسم، ويتحقق منه البرنامج"
+      },
+      "M": {
+        "label": "يدوي",
+        "desc": "يُدخله القسم مع مرجع أو دليل إلزامي"
+      },
+      "C": {
+        "label": "محسوب",
+        "desc": "يحسبه البرنامج من مؤشرات أخرى ولا يُكتب باليد أبداً"
+      }
+    },
+    "basis_types": {
+      "stock": "رصيد في نهاية الربع",
+      "ytd": "تراكمي منذ بداية السنة",
+      "quarter": "خلال الربع",
+      "annual": "سنوي / موسمي",
+      "list": "سجل تفصيلي (صفوف)",
+      "text": "نص / حالة"
+    },
+    "cover": {
+      "gen": [
+        "FIN-ACC-01",
+        "INV-DEV-01",
+        "INV-DEV-02",
+        "MSR-WQF-01",
+        "INV-RE-01",
+        "INV-PRJ-01",
+        "MSR-WQF-03",
+        "MSR-STD-01"
+      ],
+      "MSR": [
+        "MSR-STD-02",
+        "MSR-MKT-01",
+        "MSR-STD-01",
+        "MSR-WQF-15",
+        "MSR-WQF-03",
+        "MSR-WQF-01"
+      ],
+      "INV": [
+        "INV-DEV-01",
+        "INV-DEV-02",
+        "INV-RE-01",
+        "INV-PRJ-08",
+        "INV-PRJ-01",
+        "INV-RE-13"
+      ],
+      "FIN": [
+        "FIN-STB-02",
+        "FIN-ARC-08",
+        "FIN-CTL-13",
+        "FIN-PUR-02",
+        "FIN-ACC-01"
+      ]
+    },
+    "note": "القيم منقولة من التقارير للتغذية الأولية والاختبار وتخضع للمراجعة؛ الوحدة في حقل unit؛ بنود الموازنة بصيغة {spent, approved}."
+  },
+  "org": {
+    "MSR": {
+      "name": "إدارة المصارف الوقفية",
+      "short": "المصارف الوقفية",
+      "sections": {
+        "WQF": "قسم شؤون الواقفين ومتابعة الوقفيات",
+        "STD": "قسم الدراسات الوقفية",
+        "MKT": "قسم تسويق المشاريع الوقفية"
+      }
+    },
+    "INV": {
+      "name": "إدارة الاستثمار",
+      "short": "الاستثمار",
+      "sections": {
+        "DEV": "قسم تنمية الوقف",
+        "RE": "قسم إدارة العقارات الوقفية",
+        "PRJ": "قسم المشاريع"
+      }
+    },
+    "FIN": {
+      "name": "إدارة شؤون الأموال الوقفية",
+      "short": "شؤون الأموال الوقفية",
+      "sections": {
+        "ACC": "قسم حسابات الوقف",
+        "STB": "موازنة الدولة (ضمن قسم حسابات الوقف)",
+        "PUR": "قسم مشتريات الوقف",
+        "CTL": "قسم رقابة أموال الوقف",
+        "ARC": "قسم خدمات الوقف — شعبة الأرشيف المركزي"
+      }
+    }
+  },
+  "indicators": [
+    {
+      "code": "MSR-WQF-01",
+      "name": "إجمالي الحجج الوقفية ووثائق الوصايا",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "سجل الحجج والوصايا",
+      "values": {
+        "2026Q1": 30,
+        "2026Q2": 30,
+        "2026Q3": 29,
+        "2025Q3": 24
+      },
+      "note": "يُسجَّل ربعياً ويُحسب التراكمي آلياً. آلي بالكامل إذا كان سجل الحجج إلكترونياً.",
+      "formula": "",
+      "direction": "up",
+      "headline": true,
+      "obs": "ورد 30 في الربع الأول و30 في الربع الثاني ثم 29 بعنوان «حتى سبتمبر 2026»؛ الأساس الزمني غير محسوم.",
+      "cover": [
+        "dept",
+        "gen"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-02",
+      "name": "الوصايا المستلمة",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "سجل الحجج والوصايا",
+      "values": {
+        "2026Q3": 1,
+        "2025Q3": 3
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "بيانات 2026 للربع الثالث فقط بينما 2025 لفترة أطول (حسب هامش الصفحة 3)؛ المقارنة ليست مثلاً بمثل.",
+      "cover": [],
+      "seen": [
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-03",
+      "name": "مبالغ بناء المساجد المستلمة",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "quarter",
+      "source": "S",
+      "system": "سجل الحجج والوصايا",
+      "values": {
+        "2026Q1": 23.974,
+        "2026Q2": 27.14,
+        "2026Q3": 23.183,
+        "2025Q3": 20.5
+      },
+      "note": "يُستمد من سجل تبرعات المساجد؛ يرتبط بسجل المساجد الممولة.",
+      "formula": "",
+      "direction": "up",
+      "headline": true,
+      "obs": "23.97 + 27.14 في الربعين الأول والثاني ثم 23.18 بعنوان «حتى سبتمبر»؛ الرقم ربعي لا تراكمي.",
+      "cover": [
+        "dept",
+        "gen"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-04",
+      "name": "عدد المساجد الممولة",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "سجل الحجج والوصايا",
+      "values": {
+        "2026Q1": 13,
+        "2026Q2": 9,
+        "2026Q3": 19,
+        "2025Q3": 20
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-05",
+      "name": "الأوقاف النقدية — القيمة",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "quarter",
+      "source": "S",
+      "system": "سجل الحجج والوصايا",
+      "values": {
+        "2026Q1": 18.6,
+        "2026Q2": 6.02,
+        "2026Q3": 140.282,
+        "2025Q3": 6.56
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "قفزة من 6.56 إلى 140.28 تستوجب تعليقاً تفسيرياً تلقائياً (قاعدة التغير الشاذ).",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-06",
+      "name": "الأوقاف النقدية — عدد الحجج",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "سجل الحجج والوصايا",
+      "values": {
+        "2026Q1": 22,
+        "2026Q2": 15,
+        "2026Q3": 22,
+        "2025Q3": 9
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-07",
+      "name": "الأوقاف النقدية الصغيرة (أقل من 100 ألف ر.ق)",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "سجل الحجج والوصايا",
+      "values": {
+        "2026Q2": 809,
+        "2026Q3": 589
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-08",
+      "name": "أوقاف الأسهم — القيمة السوقية",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "quarter",
+      "source": "S",
+      "system": "كشوف المحافظ والبنوك",
+      "values": {
+        "2026Q1": 5.03,
+        "2026Q2": 46.46,
+        "2026Q3": 4.828
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "قيمة 2025 وردت كعدد («3 أوقاف أسهم») لا كقيمة؛ وحدة المقارنة مختلفة.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-09",
+      "name": "أوقاف الأسهم — عدد الحجج",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "سجل الحجج والوصايا",
+      "values": {
+        "2026Q1": 3,
+        "2026Q2": 2,
+        "2026Q3": 2,
+        "2025Q3": 1
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-10",
+      "name": "الأوقاف العقارية — عدد العقارات",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "سجل الحجج والوصايا",
+      "values": {
+        "2026Q1": 3,
+        "2026Q2": 11
+      },
+      "note": "الربع الثاني: عقار استثماري + 10 عقارات بنظارة الغير.",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2"
+      ]
+    },
+    {
+      "code": "MSR-WQF-11",
+      "name": "الأوقاف العقارية — القيمة السوقية",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "quarter",
+      "source": "S",
+      "system": "سجل الحجج والوصايا",
+      "values": {
+        "2026Q2": 8.76
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q2"
+      ]
+    },
+    {
+      "code": "MSR-WQF-12",
+      "name": "دعم مراكز تعليم القرآن الكريم — القيمة",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "quarter",
+      "source": "S",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q2": 1.28,
+        "2026Q3": 1.152,
+        "2025Q3": 0.917
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "1.28 في الربع الثاني ثم 1.152 بعنوان «حتى سبتمبر»؛ تراكمي ينقص.",
+      "cover": [],
+      "seen": [
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-13",
+      "name": "مراكز تعليم القرآن المدعومة — العدد",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q2": 14,
+        "2026Q3": 10,
+        "2025Q3": 9
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-14",
+      "name": "تبرعات أخرى (إفطار صائم، أضاحي، دعم مشاريع)",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "quarter",
+      "source": "S",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 1.68,
+        "2026Q2": 0.71
+      },
+      "note": "الربع الأول: إفطار الصائم من 5 متبرعين.",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2"
+      ]
+    },
+    {
+      "code": "MSR-WQF-15",
+      "name": "إجمالي المبالغ الوقفية والتبرعات",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "quarter",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 26.239,
+        "2026Q2": 90.37,
+        "2026Q3": 169.447,
+        "2025Q3": 29.06
+      },
+      "note": "",
+      "formula": "المساجد + الأوقاف النقدية + أوقاف الأسهم + مراكز القرآن + تبرعات أخرى (± العقارات حسب القرار)",
+      "direction": "up",
+      "headline": true,
+      "obs": "التعريف تغيّر ثلاث مرات: الربع الأول (مساجد + إفطار + دعم دولي)، الثاني (يشمل القيمة السوقية للعقارات)، الثالث (دون العقارات).",
+      "cover": [
+        "dept"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-16",
+      "name": "مكالمات الخط الساخن",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "مركز الاتصال وبوابة الرسائل",
+      "values": {
+        "2026Q1": 945,
+        "2026Q2": 840,
+        "2026Q3": 858,
+        "2025Q3": 771
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-17",
+      "name": "الرسائل النصية للواقفين",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "مركز الاتصال وبوابة الرسائل",
+      "values": {
+        "2026Q1": 7350,
+        "2026Q2": 4300,
+        "2026Q3": 3250,
+        "2025Q3": 3160
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-18",
+      "name": "استقبال الواقفين والنظار في مركز الواقفين",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 65,
+        "2026Q2": 35,
+        "2026Q3": 60,
+        "2025Q3": 32
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-19",
+      "name": "الكتب والمراسلات مع الواقفين والنظار",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "نظام المراسلات (G2G)",
+      "values": {
+        "2026Q1": 479
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1"
+      ]
+    },
+    {
+      "code": "MSR-WQF-20",
+      "name": "كتب رفع التقرير والحسابات السنوية للنظار",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "annual",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 85
+      },
+      "note": "نشاط سنوي يظهر في الربع الأول فقط (رفع تقرير 2025 وحساباته).",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1"
+      ]
+    },
+    {
+      "code": "MSR-WQF-21",
+      "name": "كتب للنظار لفتح حساب بنكي باسم الوقف",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "نظام المراسلات (G2G)",
+      "values": {
+        "2026Q2": 6,
+        "2026Q3": 1,
+        "2025Q3": 12
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-22",
+      "name": "تقارير النظار المحوّلة لإدارة شؤون الأموال الوقفية",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q2": 6,
+        "2026Q3": 2,
+        "2025Q3": 5
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-WQF-23",
+      "name": "تسجيل وتحديث سندات ملكية العقارات الوقفية",
+      "dept": "MSR",
+      "section": "WQF",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "نظام العقارات والإيجارات",
+      "values": {
+        "2026Q1": 15,
+        "2026Q2": 27,
+        "2026Q3": 20,
+        "2025Q3": 31
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-STD-01",
+      "name": "إجمالي دعم الدراسات والمشاريع الرعوية",
+      "dept": "MSR",
+      "section": "STD",
+      "unit": "ر.ق",
+      "kind": "amount",
+      "basis": "quarter",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 8118400,
+        "2026Q2": 5807000,
+        "2026Q3": 27607349,
+        "2025Q3": 30094264
+      },
+      "note": "",
+      "formula": "مجموع مبالغ سجل المشاريع والمبادرات المدعومة في الفترة",
+      "direction": "up",
+      "headline": true,
+      "obs": "قائمة الربع الأول مجموعها 8,123,900 بينما الإجمالي المعروض 8,118,400.",
+      "cover": [
+        "dept",
+        "gen"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-STD-02",
+      "name": "عدد المشاريع والمبادرات المدعومة",
+      "dept": "MSR",
+      "section": "STD",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 11,
+        "2026Q2": 8,
+        "2026Q3": 5,
+        "2025Q3": 5
+      },
+      "note": "",
+      "formula": "عدد صفوف السجل في الفترة",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [
+        "dept"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-STD-03",
+      "name": "عدد المستفيدين من المشاريع المدعومة",
+      "dept": "MSR",
+      "section": "STD",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q2": 3760,
+        "2026Q3": 2607,
+        "2025Q3": "غير متاح"
+      },
+      "note": "أعداد المستفيدين لعام 2025 غير متاحة (هامش الصفحة 4 من تقرير الربع الثالث).",
+      "formula": "مجموع المستفيدين في السجل",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-STD-04",
+      "name": "سجل المشاريع والمبادرات المدعومة",
+      "dept": "MSR",
+      "section": "STD",
+      "unit": "قائمة",
+      "kind": "list",
+      "basis": "list",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 8,
+        "2026Q2": 8,
+        "2026Q3": 5,
+        "2025Q3": 5
+      },
+      "note": "حقول الصف: اسم المشروع/المبادرة، الجهة المستفيدة، المبلغ، عدد المستفيدين، تاريخ الاعتماد، بند الموازنة. يُربط ببند الدعم في نظام الموازنة عند توفره فيصبح شبه آلي.",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-STD-05",
+      "name": "الفعاليات المدعومة",
+      "dept": "MSR",
+      "section": "STD",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 14
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1"
+      ]
+    },
+    {
+      "code": "MSR-MKT-01",
+      "name": "إجمالي المخرجات الإعلامية",
+      "dept": "MSR",
+      "section": "MKT",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 162,
+        "2026Q2": 86,
+        "2026Q3": 89,
+        "2025Q3": 92
+      },
+      "note": "",
+      "formula": "مجموع المكونات المعتمدة (أخبار الوكالة والصحف + صفحات الشرق + صفحات الراية + منشورات التواصل + الموقع الرسمي + التصريحات)",
+      "direction": "up",
+      "headline": true,
+      "obs": "المكونات اختلفت كل ربع: الأول يضم صفحات رمضان والمسابقة ومجموعها لا يساوي 162؛ الثاني يضم الموقع الرسمي؛ الثالث يضم منشورات التواصل.",
+      "cover": [
+        "dept"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-MKT-02",
+      "name": "الأخبار المنشورة في وكالة الأنباء القطرية والصحف",
+      "dept": "MSR",
+      "section": "MKT",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q2": 30,
+        "2026Q3": 25,
+        "2025Q3": 28
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-MKT-03",
+      "name": "الأخبار المنشورة في الموقع الرسمي",
+      "dept": "MSR",
+      "section": "MKT",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "نظام إدارة المحتوى ومنصات التواصل",
+      "values": {
+        "2026Q1": 46,
+        "2026Q2": 25
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2"
+      ]
+    },
+    {
+      "code": "MSR-MKT-04",
+      "name": "منشورات وسائل التواصل الاجتماعي",
+      "dept": "MSR",
+      "section": "MKT",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "S",
+      "system": "نظام إدارة المحتوى ومنصات التواصل",
+      "values": {
+        "2026Q3": 40,
+        "2025Q3": 40
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-MKT-05",
+      "name": "الصفحات الأسبوعية بجريدة الشرق",
+      "dept": "MSR",
+      "section": "MKT",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 12,
+        "2026Q2": 12,
+        "2026Q3": 12,
+        "2025Q3": 12
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-MKT-06",
+      "name": "الصفحات الأسبوعية بجريدة الراية",
+      "dept": "MSR",
+      "section": "MKT",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 12,
+        "2026Q2": 12,
+        "2026Q3": 12,
+        "2025Q3": 12
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-MKT-07",
+      "name": "الصفحات اليومية الرمضانية بجريدة الشرق",
+      "dept": "MSR",
+      "section": "MKT",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "annual",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 29
+      },
+      "note": "مؤشر موسمي (رمضان).",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1"
+      ]
+    },
+    {
+      "code": "MSR-MKT-08",
+      "name": "التصريحات الصحفية والردود الإعلامية",
+      "dept": "MSR",
+      "section": "MKT",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 18,
+        "2026Q2": 7
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2"
+      ]
+    },
+    {
+      "code": "MSR-MKT-09",
+      "name": "مسابقة شهر رمضان (الشرق + تواصل)",
+      "dept": "MSR",
+      "section": "MKT",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "annual",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 48
+      },
+      "note": "مؤشر موسمي (رمضان).",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1"
+      ]
+    },
+    {
+      "code": "MSR-MKT-10",
+      "name": "إعلانات رمضان (تلفزيون وإذاعة)",
+      "dept": "MSR",
+      "section": "MKT",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "annual",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 180
+      },
+      "note": "الربع الأول: 120 تلفزيون قطر، 30 إذاعة قطر، 30 إذاعة القرآن.",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1"
+      ]
+    },
+    {
+      "code": "MSR-MKT-11",
+      "name": "حلقات برنامج «ذخر» الإذاعي",
+      "dept": "MSR",
+      "section": "MKT",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "quarter",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q3": 3,
+        "2025Q3": 3
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-MKT-12",
+      "name": "الحملات والفعاليات المنفذة",
+      "dept": "MSR",
+      "section": "MKT",
+      "unit": "قائمة",
+      "kind": "list",
+      "basis": "list",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 14,
+        "2026Q2": 4,
+        "2026Q3": 4
+      },
+      "note": "حقول الصف: اسم الحملة/الفعالية، النوع، التاريخ، الشريك، رابط أو دليل.",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "MSR-MKT-13",
+      "name": "المشاركات في المعارض والمؤتمرات",
+      "dept": "MSR",
+      "section": "MKT",
+      "unit": "قائمة",
+      "kind": "list",
+      "basis": "list",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 1,
+        "2026Q2": 1,
+        "2026Q3": 2,
+        "2025Q3": 1
+      },
+      "note": "الربع الأول: أسبوع النزيل الخليجي؛ الثاني: مؤتمر الدوحة للمال الإسلامي؛ الثالث: العودة للمدارس و«ساعة لساعة».",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-DEV-01",
+      "name": "قيمة المحفظة الاستثمارية (القيمة السوقية)",
+      "dept": "INV",
+      "section": "DEV",
+      "unit": "ر.ق",
+      "kind": "amount",
+      "basis": "stock",
+      "source": "S",
+      "system": "كشوف المحافظ والبنوك",
+      "values": {
+        "2026Q1": 8989728996,
+        "2026Q2": 9099215116,
+        "2026Q3": 9051210260,
+        "2025Q3": 9046317714
+      },
+      "note": "رصيد في تاريخ نهاية الربع؛ يُستورد من كشوف المحافظ أو نظام الاستثمار إن وجد.",
+      "formula": "",
+      "direction": "up",
+      "headline": true,
+      "obs": "",
+      "cover": [
+        "dept",
+        "gen"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-DEV-02",
+      "name": "إجمالي ريع (أرباح) المحفظة الاستثمارية",
+      "dept": "INV",
+      "section": "DEV",
+      "unit": "ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 97898910,
+        "2026Q2": 209441771,
+        "2026Q3": 289221838,
+        "2025Q3": 315810928
+      },
+      "note": "",
+      "formula": "ريع العقارات + عوائد الودائع + أرباح الأسهم المدرجة + أرباح الأسهم غير المدرجة",
+      "direction": "up",
+      "headline": true,
+      "obs": "غلاف تقرير الربع الثالث استخدم 289.5 (رقم حسابات الوقف) لسنة 2026 و315.811 (رقم تنمية الوقف) لسنة 2025.",
+      "cover": [
+        "dept",
+        "gen"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-DEV-03",
+      "name": "المحفظة العقارية — القيمة",
+      "dept": "INV",
+      "section": "DEV",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "stock",
+      "source": "S",
+      "system": "كشوف المحافظ والبنوك",
+      "values": {
+        "2026Q1": 4850,
+        "2026Q2": 4945,
+        "2026Q3": 5067,
+        "2025Q3": 4809.7
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-DEV-04",
+      "name": "المحفظة العقارية — ريع الإيجارات",
+      "dept": "INV",
+      "section": "DEV",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام العقارات والإيجارات",
+      "values": {
+        "2026Q1": 54,
+        "2026Q2": 113.5,
+        "2026Q3": 170.9,
+        "2025Q3": 167.98
+      },
+      "note": "هو نفسه مؤشر تحصيل الإيجارات INV-RE-01؛ يُعرّف مرة واحدة ويُشار إليه في الصفحتين.",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-DEV-05",
+      "name": "محفظة الودائع — القيمة",
+      "dept": "INV",
+      "section": "DEV",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "stock",
+      "source": "S",
+      "system": "كشوف المحافظ والبنوك",
+      "values": {
+        "2026Q1": 2057,
+        "2026Q2": 2057,
+        "2026Q3": 2057,
+        "2025Q3": 2040.3
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-DEV-06",
+      "name": "محفظة الودائع — العوائد",
+      "dept": "INV",
+      "section": "DEV",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "S",
+      "system": "كشوف المحافظ والبنوك",
+      "values": {
+        "2026Q1": 17,
+        "2026Q2": 34.3,
+        "2026Q3": 51.6,
+        "2025Q3": 53.55
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-DEV-07",
+      "name": "محفظة الأسهم المدرجة — القيمة السوقية",
+      "dept": "INV",
+      "section": "DEV",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "stock",
+      "source": "S",
+      "system": "كشوف المحافظ والبنوك",
+      "values": {
+        "2026Q1": 1747,
+        "2026Q2": 1754,
+        "2026Q3": 1584,
+        "2025Q3": 1858.6
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-DEV-08",
+      "name": "محفظة الأسهم المدرجة — الأرباح الموزعة",
+      "dept": "INV",
+      "section": "DEV",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "S",
+      "system": "كشوف المحافظ والبنوك",
+      "values": {
+        "2026Q1": 27,
+        "2026Q2": 48.7,
+        "2026Q3": 48.7,
+        "2025Q3": 80.28
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-DEV-09",
+      "name": "محفظة الأسهم غير المدرجة — القيمة",
+      "dept": "INV",
+      "section": "DEV",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "stock",
+      "source": "S",
+      "system": "كشوف المحافظ والبنوك",
+      "values": {
+        "2026Q1": 333,
+        "2026Q2": 342.6,
+        "2026Q3": 342.6,
+        "2025Q3": 337.7
+      },
+      "note": "التقييم سنوي؛ قيمة 2025 تستند إلى تقييم نهاية 2024.",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-DEV-10",
+      "name": "محفظة الأسهم غير المدرجة — الأرباح",
+      "dept": "INV",
+      "section": "DEV",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "S",
+      "system": "كشوف المحافظ والبنوك",
+      "values": {
+        "2026Q1": 0,
+        "2026Q2": 13,
+        "2026Q3": 18,
+        "2025Q3": 14.0
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-DEV-11",
+      "name": "قراءة المقارنة (تعليق تحليلي)",
+      "dept": "INV",
+      "section": "DEV",
+      "unit": "نص",
+      "kind": "text",
+      "basis": "text",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": "✓",
+        "2026Q2": "✓",
+        "2026Q3": "✓"
+      },
+      "note": "فقرة يكتبها القسم؛ يقترح البرنامج صياغة أولية من الأرقام ويُبقي القرار للقسم.",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-RE-01",
+      "name": "تحصيل الإيجارات",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام العقارات والإيجارات",
+      "values": {
+        "2026Q1": 54.42,
+        "2026Q2": 113.5,
+        "2026Q3": 170.9,
+        "2025Q3": 167.983
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": true,
+      "obs": "",
+      "cover": [
+        "dept",
+        "gen"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-RE-02",
+      "name": "المستهدف من تحصيل الإيجارات",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "S",
+      "system": "نظام العقارات والإيجارات",
+      "values": {},
+      "note": "غير معروض في التقارير؛ يُستنتج من نسبة الإنجاز (نحو 178 مليون حتى سبتمبر 2026). يجب إدخاله ليُحسب المؤشر التالي.",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": []
+    },
+    {
+      "code": "INV-RE-03",
+      "name": "نسبة إنجاز تحصيل الإيجارات",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "%",
+      "kind": "percent",
+      "basis": "ytd",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 91.4,
+        "2026Q2": 97,
+        "2026Q3": 96,
+        "2025Q3": 100
+      },
+      "note": "",
+      "formula": "المحصَّل ÷ المستهدف",
+      "direction": "up",
+      "headline": false,
+      "obs": "سُمّيت «نسبة التحصيل» في صفحة و«نسبة الإنجاز» في أخرى داخل التقرير نفسه.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-RE-04",
+      "name": "المصروفات المعتمدة (صيانة وخدمات الوحدات)",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": 15.02,
+        "2026Q2": 19.4,
+        "2026Q3": 29.0,
+        "2025Q3": 29.306
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-RE-05",
+      "name": "إجمالي طلبات العقارات",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 922,
+        "2026Q2": 1673,
+        "2026Q3": 2597,
+        "2025Q3": 2813
+      },
+      "note": "",
+      "formula": "الصيانة + سندات القبض + عقود الإيجارات + طلبات الصرف",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-RE-06",
+      "name": "طلبات الصيانة",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام العقارات والإيجارات",
+      "values": {
+        "2026Q1": 371,
+        "2026Q2": 454,
+        "2026Q3": 1101,
+        "2025Q3": 1245
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-RE-07",
+      "name": "طلبات الصيانة الشاملة",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام العقارات والإيجارات",
+      "values": {
+        "2026Q1": 89,
+        "2026Q2": 103,
+        "2026Q3": 205,
+        "2025Q3": 267
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-RE-08",
+      "name": "طلبات الصيانات الأخرى المتفرقة",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام العقارات والإيجارات",
+      "values": {
+        "2026Q1": 282,
+        "2026Q2": 351,
+        "2026Q3": 896,
+        "2025Q3": 978
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-RE-09",
+      "name": "طلبات سندات القبض",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام العقارات والإيجارات",
+      "values": {
+        "2026Q1": 189,
+        "2026Q2": 452,
+        "2026Q3": 541,
+        "2025Q3": 796
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "قيمة 2026 (541) تختلف عن «سندات قبض» في قسم الرقابة (625) رغم تطابق 2025 (796) في الصفحتين.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-RE-10",
+      "name": "طلبات عقود الإيجارات",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام العقارات والإيجارات",
+      "values": {
+        "2026Q1": 240,
+        "2026Q2": 444,
+        "2026Q3": 444,
+        "2025Q3": 269
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "444 في الربع الثاني و444 في الثالث؛ قيمة تراكمية لم تتغير.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-RE-11",
+      "name": "طلبات الصرف",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام العقارات والإيجارات",
+      "values": {
+        "2026Q1": 122,
+        "2026Q2": 323,
+        "2026Q3": 511,
+        "2025Q3": 503
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-RE-12",
+      "name": "عدد الوحدات حسب الحالة (مؤجرة / شاغرة / صيانة / أخرى)",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "stock",
+      "source": "A",
+      "system": "نظام العقارات والإيجارات",
+      "values": {},
+      "note": "الأعداد غير معروضة في التقارير (النسب فقط)؛ تخزين الأعداد يجعل النسب التالية محسوبة.",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": []
+    },
+    {
+      "code": "INV-RE-13",
+      "name": "نسبة الوحدات المؤجرة",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "%",
+      "kind": "percent",
+      "basis": "stock",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 91,
+        "2026Q2": 93,
+        "2026Q3": 93,
+        "2025Q3": 84.4
+      },
+      "note": "",
+      "formula": "المؤجرة ÷ إجمالي الوحدات",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [
+        "dept"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-RE-14",
+      "name": "نسبة الوحدات الشاغرة",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "%",
+      "kind": "percent",
+      "basis": "stock",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 6,
+        "2026Q2": 6.8,
+        "2026Q3": 6.7,
+        "2025Q3": 2.4
+      },
+      "note": "",
+      "formula": "",
+      "direction": "down",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-RE-15",
+      "name": "نسبة الوحدات تحت الصيانة",
+      "dept": "INV",
+      "section": "RE",
+      "unit": "%",
+      "kind": "percent",
+      "basis": "stock",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 3,
+        "2026Q2": 0.2,
+        "2026Q3": 0.1,
+        "2025Q3": 1.2
+      },
+      "note": "",
+      "formula": "",
+      "direction": "down",
+      "headline": false,
+      "obs": "توزيع 2025 يشمل حالات إضافية (إنشاء وتطوير) فلا يكتمل إلى 100%.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-PRJ-01",
+      "name": "الموازنة المعتمدة للمشاريع الوقفية",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "ر.ق",
+      "kind": "amount",
+      "basis": "stock",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": 230190330,
+        "2026Q2": 335392284,
+        "2026Q3": 451393616,
+        "2025Q3": 371089325
+      },
+      "note": "المثال الذي ذكرته: المعتمد حتى الربع، ومنه يُحسب المنصرف والفائض.",
+      "formula": "",
+      "direction": "up",
+      "headline": true,
+      "obs": "",
+      "cover": [
+        "dept",
+        "gen"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-PRJ-02",
+      "name": "المنصرف من موازنة المشاريع",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "%",
+      "kind": "percent",
+      "basis": "stock",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": 7.9,
+        "2026Q2": 29,
+        "2026Q3": 37,
+        "2025Q3": 19.6
+      },
+      "note": "يُخزَّن المبلغ من نظام الموازنة وتُحسب النسبة؛ النسب المعروضة كما وردت.",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-PRJ-03",
+      "name": "الارتباطات",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "%",
+      "kind": "percent",
+      "basis": "stock",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": 7.6,
+        "2026Q2": 3,
+        "2026Q3": 1,
+        "2025Q3": 6.1
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-PRJ-04",
+      "name": "طلبات الطرح",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "%",
+      "kind": "percent",
+      "basis": "stock",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": 31.0,
+        "2026Q2": 21,
+        "2026Q3": 20,
+        "2025Q3": 28.1
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-PRJ-05",
+      "name": "الدفعات المستحقة",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "%",
+      "kind": "percent",
+      "basis": "stock",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": 53.5,
+        "2026Q2": 48,
+        "2026Q3": 37,
+        "2025Q3": 30.7
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-PRJ-06",
+      "name": "نسبة استخدام الموازنة",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "%",
+      "kind": "percent",
+      "basis": "stock",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 88.5,
+        "2026Q2": 98,
+        "2026Q3": 95,
+        "2025Q3": 84.5
+      },
+      "note": "",
+      "formula": "(المنصرف + الارتباطات + طلبات الطرح + الدفعات المستحقة) ÷ المعتمد",
+      "direction": "up",
+      "headline": false,
+      "obs": "في الربع الأول نسب التوزيع من المستخدم (مجموعها 100%)، وفي الثالث من المعتمد (مجموعها 95%)؛ أساسان مختلفان.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-PRJ-07",
+      "name": "الفائض غير المستخدم",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "%",
+      "kind": "percent",
+      "basis": "stock",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 11.5,
+        "2026Q2": 2,
+        "2026Q3": 5,
+        "2025Q3": 15.5
+      },
+      "note": "الربع الأول: 26.4 مليون ر.ق.",
+      "formula": "المعتمد − المستخدم",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-PRJ-08",
+      "name": "عدد المشاريع الوقفية",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "stock",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 43,
+        "2026Q2": 40,
+        "2026Q3": 44,
+        "2025Q3": 23
+      },
+      "note": "",
+      "formula": "عدد المشاريع النشطة في سجل المشاريع",
+      "direction": "up",
+      "headline": true,
+      "obs": "الربع الأول: 43 بينما مجموع الحالات المعروضة 40.",
+      "cover": [
+        "dept"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-PRJ-09",
+      "name": "المشاريع تحت الطرح للتصميم",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "stock",
+      "source": "S",
+      "system": "سجل المشاريع (القسم)",
+      "values": {
+        "2026Q1": 3,
+        "2026Q2": 6,
+        "2026Q3": 3,
+        "2025Q3": 0
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-PRJ-10",
+      "name": "المشاريع تحت التصميم — الرئيسية",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "stock",
+      "source": "S",
+      "system": "سجل المشاريع (القسم)",
+      "values": {
+        "2026Q1": 6,
+        "2026Q2": 6,
+        "2026Q3": 6,
+        "2025Q3": 9
+      },
+      "note": "قيمة 2025 (9) غير مفصولة بين رئيسية وصغيرة.",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-PRJ-11",
+      "name": "المشاريع تحت التصميم — الصغيرة",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "stock",
+      "source": "S",
+      "system": "سجل المشاريع (القسم)",
+      "values": {
+        "2026Q1": 21,
+        "2026Q2": 15,
+        "2026Q3": 23
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-PRJ-12",
+      "name": "المشاريع تحت الطرح للتنفيذ",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "stock",
+      "source": "S",
+      "system": "سجل المشاريع (القسم)",
+      "values": {
+        "2026Q1": 3,
+        "2026Q2": 4,
+        "2026Q3": 4,
+        "2025Q3": 4
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-PRJ-13",
+      "name": "المشاريع تحت التنفيذ",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "stock",
+      "source": "S",
+      "system": "سجل المشاريع (القسم)",
+      "values": {
+        "2026Q1": 7,
+        "2026Q2": 9,
+        "2026Q3": 8,
+        "2025Q3": 5
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "INV-PRJ-14",
+      "name": "المشاريع المكتملة والمفتتحة خلال السنة",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "S",
+      "system": "سجل المشاريع (القسم)",
+      "values": {
+        "2025Q3": 5
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": []
+    },
+    {
+      "code": "INV-PRJ-15",
+      "name": "سجل المشاريع الوقفية",
+      "dept": "INV",
+      "section": "PRJ",
+      "unit": "قائمة",
+      "kind": "list",
+      "basis": "list",
+      "source": "S",
+      "system": "سجل المشاريع (القسم)",
+      "values": {},
+      "note": "حقول الصف: اسم المشروع، الحالة، الموازنة، المنصرف، نسبة الإنجاز الفعلي، تاريخ التسليم المتوقع. منه تُحسب كل أعداد الحالات.",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": []
+    },
+    {
+      "code": "FIN-ACC-01",
+      "name": "إجمالي حقوق الواقفين (القيمة الدفترية)",
+      "dept": "FIN",
+      "section": "ACC",
+      "unit": "ر.ق",
+      "kind": "amount",
+      "basis": "stock",
+      "source": "A",
+      "system": "النظام المالي (الأستاذ العام)",
+      "values": {
+        "2026Q1": 6537237491,
+        "2026Q2": 6643551222,
+        "2026Q3": 6749047956,
+        "2025Q3": 6238040321
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": true,
+      "obs": "",
+      "cover": [
+        "dept",
+        "gen"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ACC-02",
+      "name": "العقارات والممتلكات والمعدات",
+      "dept": "FIN",
+      "section": "ACC",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "stock",
+      "source": "A",
+      "system": "النظام المالي (الأستاذ العام)",
+      "values": {
+        "2026Q1": 2950.7,
+        "2026Q2": 2901.8,
+        "2026Q3": 2976.5,
+        "2025Q3": 2689.5
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ACC-03",
+      "name": "الأسهم والشركات الزميلة",
+      "dept": "FIN",
+      "section": "ACC",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "stock",
+      "source": "A",
+      "system": "النظام المالي (الأستاذ العام)",
+      "values": {
+        "2026Q1": 2088.3,
+        "2026Q2": 2204.4,
+        "2026Q3": 2211.5,
+        "2025Q3": 2092.9
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ACC-04",
+      "name": "الودائع لأجل",
+      "dept": "FIN",
+      "section": "ACC",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "stock",
+      "source": "A",
+      "system": "النظام المالي (الأستاذ العام)",
+      "values": {
+        "2026Q1": 2057.2,
+        "2026Q2": 2057.2,
+        "2026Q3": 2057.2,
+        "2025Q3": 2040.3
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ACC-05",
+      "name": "نقد وأرصدة البنوك",
+      "dept": "FIN",
+      "section": "ACC",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "stock",
+      "source": "A",
+      "system": "النظام المالي (الأستاذ العام)",
+      "values": {
+        "2026Q1": 60.0,
+        "2026Q2": 90.2,
+        "2026Q3": 122.7,
+        "2025Q3": 22.9
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ACC-06",
+      "name": "ريع الوقف (الإيرادات)",
+      "dept": "FIN",
+      "section": "ACC",
+      "unit": "ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "A",
+      "system": "النظام المالي (الأستاذ العام)",
+      "values": {
+        "2026Q1": 74560000,
+        "2026Q2": 210292271,
+        "2026Q3": 289483838,
+        "2025Q3": 318222453
+      },
+      "note": "يختلف عن ريع المحفظة في قسم تنمية الوقف (أساس محاسبي مقابل أساس المحافظ)؛ يُعرض كل منهما باسمه.",
+      "formula": "",
+      "direction": "up",
+      "headline": true,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ACC-07",
+      "name": "مصاريف الأنشطة وإدارة الوقف",
+      "dept": "FIN",
+      "section": "ACC",
+      "unit": "ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "A",
+      "system": "النظام المالي (الأستاذ العام)",
+      "values": {
+        "2026Q1": 63450000,
+        "2026Q2": 124791408,
+        "2026Q3": 207546064,
+        "2025Q3": 202500874
+      },
+      "note": "",
+      "formula": "",
+      "direction": "down",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ACC-08",
+      "name": "صافي الريع بعد المصاريف",
+      "dept": "FIN",
+      "section": "ACC",
+      "unit": "ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 11110000,
+        "2026Q2": 85500863,
+        "2026Q3": 81937774,
+        "2025Q3": 115721579
+      },
+      "note": "مؤشر مقترح غير موجود في التقارير الحالية؛ يُحسب تلقائياً.",
+      "formula": "الإيرادات − المصاريف",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-STB-01",
+      "name": "إجمالي المعتمد للصرف — موازنة الدولة التشغيلية",
+      "dept": "FIN",
+      "section": "STB",
+      "unit": "ر.ق",
+      "kind": "amount",
+      "basis": "stock",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": 8000000,
+        "2026Q2": 7500000,
+        "2026Q3": 7500000,
+        "2025Q3": 5500000
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "المعتمد تغيّر من 8.0 مليون في الربع الأول إلى 7.5 مليون في الثاني دون إشارة؛ يلزم ترقيم نسخ الموازنة.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-STB-02",
+      "name": "إجمالي المنصرف فعلياً — موازنة الدولة",
+      "dept": "FIN",
+      "section": "STB",
+      "unit": "ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": 388879,
+        "2026Q2": 2148763,
+        "2026Q3": 5373981,
+        "2025Q3": 2754209
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": true,
+      "obs": "",
+      "cover": [
+        "dept"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-STB-03",
+      "name": "نسبة الصرف الإجمالية",
+      "dept": "FIN",
+      "section": "STB",
+      "unit": "%",
+      "kind": "percent",
+      "basis": "ytd",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 5,
+        "2026Q2": 29,
+        "2026Q3": 72,
+        "2025Q3": 50.08
+      },
+      "note": "",
+      "formula": "المنصرف ÷ المعتمد",
+      "direction": "up",
+      "headline": false,
+      "obs": "2025 بكسرين عشريين (50.08%) و2026 عدد صحيح (72%)؛ دقة العرض غير موحدة.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-STB-04",
+      "name": "بند: هدايا الواقفين",
+      "dept": "FIN",
+      "section": "STB",
+      "unit": "ر.ق",
+      "kind": "budgetline",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": {
+          "spent": 0,
+          "approved": 1008000
+        },
+        "2026Q2": {
+          "spent": 0,
+          "approved": 1008000
+        },
+        "2026Q3": {
+          "spent": 1008000,
+          "approved": 1008000
+        },
+        "2025Q3": {
+          "spent": 0,
+          "approved": 1040000
+        }
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-STB-05",
+      "name": "بند: الحملة الإعلانية في رمضان (إذاعة وتلفزيون)",
+      "dept": "FIN",
+      "section": "STB",
+      "unit": "ر.ق",
+      "kind": "budgetline",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": {
+          "spent": 0,
+          "approved": 800000
+        },
+        "2026Q2": {
+          "spent": 684000,
+          "approved": 684000
+        },
+        "2026Q3": {
+          "spent": 684000,
+          "approved": 684000
+        },
+        "2025Q3": {
+          "spent": 744000,
+          "approved": 744000
+        }
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-STB-06",
+      "name": "بند: مصروفات الهواتف (أوريدو)",
+      "dept": "FIN",
+      "section": "STB",
+      "unit": "ر.ق",
+      "kind": "budgetline",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": {
+          "spent": 38905,
+          "approved": 150000
+        },
+        "2026Q2": {
+          "spent": 280187,
+          "approved": 600000
+        },
+        "2026Q3": {
+          "spent": 442090,
+          "approved": 600000
+        },
+        "2025Q3": {
+          "spent": 384951,
+          "approved": 600000
+        }
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "المعتمد 150 ألفاً في الربع الأول ثم 600 ألف بعده.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-STB-07",
+      "name": "بند: أوامر التكليف (مهام وظيفية)",
+      "dept": "FIN",
+      "section": "STB",
+      "unit": "ر.ق",
+      "kind": "budgetline",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": {
+          "spent": 147000,
+          "approved": 588000
+        },
+        "2026Q2": {
+          "spent": 294000,
+          "approved": 588000
+        },
+        "2026Q3": {
+          "spent": 441000,
+          "approved": 588000
+        },
+        "2025Q3": {
+          "spent": 294000,
+          "approved": 294000
+        }
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-STB-08",
+      "name": "بند: استئجار السيارات",
+      "dept": "FIN",
+      "section": "STB",
+      "unit": "ر.ق",
+      "kind": "budgetline",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": {
+          "spent": 118503,
+          "approved": 458220
+        },
+        "2026Q2": {
+          "spent": 232008,
+          "approved": 471348
+        },
+        "2026Q3": {
+          "spent": 376944,
+          "approved": 507288
+        },
+        "2025Q3": {
+          "spent": 310428,
+          "approved": 550800
+        }
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "المعتمد تغيّر ثلاث مرات خلال السنة (458 → 471 → 507 ألفاً).",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-STB-09",
+      "name": "بند: نفقات الحلقات الإذاعية (برنامج ذخر)",
+      "dept": "FIN",
+      "section": "STB",
+      "unit": "ر.ق",
+      "kind": "budgetline",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q2": {
+          "spent": 0,
+          "approved": 420000
+        },
+        "2026Q3": {
+          "spent": 420000,
+          "approved": 420000
+        },
+        "2025Q3": "غير متاح"
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-STB-10",
+      "name": "بند: هدايا تذكارية للإدارة العامة للأوقاف",
+      "dept": "FIN",
+      "section": "STB",
+      "unit": "ر.ق",
+      "kind": "budgetline",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q2": {
+          "spent": 0,
+          "approved": 400000
+        },
+        "2026Q3": {
+          "spent": 0,
+          "approved": 400000
+        },
+        "2025Q3": "غير متاح"
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-STB-11",
+      "name": "بند: مصروفات الكهرباء والماء (كهرماء)",
+      "dept": "FIN",
+      "section": "STB",
+      "unit": "ر.ق",
+      "kind": "budgetline",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": {
+          "spent": 47271,
+          "approved": 600000
+        },
+        "2026Q2": {
+          "spent": 145198,
+          "approved": 360000
+        },
+        "2026Q3": {
+          "spent": 303710,
+          "approved": 360000
+        },
+        "2025Q3": {
+          "spent": 196313,
+          "approved": 395000
+        }
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "المعتمد 600 ألف في الربع الأول ثم 360 ألفاً.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-STB-12",
+      "name": "بند: مصروفات ضيافة ومؤتمرات وقرطاسية",
+      "dept": "FIN",
+      "section": "STB",
+      "unit": "ر.ق",
+      "kind": "budgetline",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": {
+          "spent": 5200,
+          "approved": 500000
+        }
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1"
+      ]
+    },
+    {
+      "code": "FIN-STB-13",
+      "name": "بند: صيانة نظام الحريق (شركة أوروبا للمصاعد)",
+      "dept": "FIN",
+      "section": "STB",
+      "unit": "ر.ق",
+      "kind": "budgetline",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام الموازنة",
+      "values": {
+        "2026Q1": {
+          "spent": 32000,
+          "approved": 112000
+        }
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1"
+      ]
+    },
+    {
+      "code": "FIN-PUR-01",
+      "name": "إجمالي طلبات الشراء والتكليف والمناقصات",
+      "dept": "FIN",
+      "section": "PUR",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المشتريات",
+      "values": {
+        "2026Q1": 91,
+        "2026Q2": 204,
+        "2026Q3": 263,
+        "2025Q3": 143
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-PUR-02",
+      "name": "التكلفة التقديرية الإجمالية",
+      "dept": "FIN",
+      "section": "PUR",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المشتريات",
+      "values": {
+        "2026Q1": 491,
+        "2026Q2": 201,
+        "2026Q3": 216.7,
+        "2025Q3": 194.03
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": true,
+      "obs": "491 في الربع الأول ثم 201 في الثاني؛ تراكمي ينقص (مناقصة عامة واحدة بتقدير 424.86 مليوناً).",
+      "cover": [
+        "dept"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-PUR-03",
+      "name": "إجمالي قيمة التعاقد",
+      "dept": "FIN",
+      "section": "PUR",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المشتريات",
+      "values": {
+        "2026Q1": 25.4,
+        "2026Q2": 88.0,
+        "2026Q3": 140.2,
+        "2025Q3": 114.16
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-PUR-04",
+      "name": "تكليف مباشر — عدد الطلبات",
+      "dept": "FIN",
+      "section": "PUR",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المشتريات",
+      "values": {
+        "2026Q1": 50,
+        "2026Q2": 105,
+        "2026Q3": 124,
+        "2025Q3": 72
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-PUR-05",
+      "name": "تكليف مباشر — التكلفة التقديرية",
+      "dept": "FIN",
+      "section": "PUR",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المشتريات",
+      "values": {
+        "2026Q1": 36.58,
+        "2026Q2": 71.94,
+        "2026Q3": 72.56,
+        "2025Q3": 54.351
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-PUR-06",
+      "name": "مناقصة محدودة — عدد الطلبات",
+      "dept": "FIN",
+      "section": "PUR",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المشتريات",
+      "values": {
+        "2026Q1": 28,
+        "2026Q2": 68,
+        "2026Q3": 96,
+        "2025Q3": 32
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-PUR-07",
+      "name": "مناقصة محدودة — التكلفة التقديرية",
+      "dept": "FIN",
+      "section": "PUR",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المشتريات",
+      "values": {
+        "2026Q1": 29.37,
+        "2026Q2": 27.39,
+        "2026Q3": 31.97,
+        "2025Q3": 17.611
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "29.37 ثم 27.39؛ تراكمي ينقص.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-PUR-08",
+      "name": "أمر شراء — عدد الطلبات",
+      "dept": "FIN",
+      "section": "PUR",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المشتريات",
+      "values": {
+        "2026Q1": 7,
+        "2026Q2": 17,
+        "2026Q3": 23,
+        "2025Q3": 9
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-PUR-09",
+      "name": "أمر شراء — التكلفة التقديرية",
+      "dept": "FIN",
+      "section": "PUR",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المشتريات",
+      "values": {
+        "2026Q1": 0.44,
+        "2026Q2": 0.38,
+        "2026Q3": 0.5,
+        "2025Q3": 0.237
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "0.44 ثم 0.38؛ تراكمي ينقص.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-PUR-10",
+      "name": "مناقصة عامة — عدد الطلبات",
+      "dept": "FIN",
+      "section": "PUR",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المشتريات",
+      "values": {
+        "2026Q1": 6,
+        "2026Q2": 14,
+        "2026Q3": 20,
+        "2025Q3": 30
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-PUR-11",
+      "name": "مناقصة عامة — التكلفة التقديرية",
+      "dept": "FIN",
+      "section": "PUR",
+      "unit": "مليون ر.ق",
+      "kind": "amount",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المشتريات",
+      "values": {
+        "2026Q1": 424.86,
+        "2026Q2": 101.38,
+        "2026Q3": 111.65,
+        "2025Q3": 121.825
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-CTL-01",
+      "name": "إجمالي المستندات المنجزة — الرقابة المالية",
+      "dept": "FIN",
+      "section": "CTL",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 1168,
+        "2026Q2": 3168,
+        "2026Q3": 4595,
+        "2025Q3": 5016
+      },
+      "note": "",
+      "formula": "قيود + سندات قبض + سندات إيداع + تسويات + سندات صرف",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-CTL-02",
+      "name": "قيود يومية",
+      "dept": "FIN",
+      "section": "CTL",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "النظام المالي (الأستاذ العام)",
+      "values": {
+        "2026Q1": 757,
+        "2026Q2": 2142,
+        "2026Q3": 3164,
+        "2025Q3": 3313
+      },
+      "note": "يُعدّ من النظام المالي إذا كان سير اعتماد المستندات موثقاً فيه، وإلا من سجل القسم.",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-CTL-03",
+      "name": "سندات قبض",
+      "dept": "FIN",
+      "section": "CTL",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "النظام المالي (الأستاذ العام)",
+      "values": {
+        "2026Q1": 179,
+        "2026Q2": 450,
+        "2026Q3": 625,
+        "2025Q3": 796
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-CTL-04",
+      "name": "سندات إيداع",
+      "dept": "FIN",
+      "section": "CTL",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "النظام المالي (الأستاذ العام)",
+      "values": {
+        "2026Q1": 136,
+        "2026Q2": 317,
+        "2026Q3": 459,
+        "2025Q3": 554
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-CTL-05",
+      "name": "تسويات بنكية",
+      "dept": "FIN",
+      "section": "CTL",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "النظام المالي (الأستاذ العام)",
+      "values": {
+        "2026Q1": 74,
+        "2026Q2": 222,
+        "2026Q3": 297,
+        "2025Q3": 297
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "297 في 2025 و297 في 2026 (حتى سبتمبر)؛ تطابق يستحق التحقق.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-CTL-06",
+      "name": "سندات صرف",
+      "dept": "FIN",
+      "section": "CTL",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "النظام المالي (الأستاذ العام)",
+      "values": {
+        "2026Q1": 22,
+        "2026Q2": 37,
+        "2026Q3": 50,
+        "2025Q3": 56
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-CTL-07",
+      "name": "إجمالي التدقيق على العقود (معاملة مدققة)",
+      "dept": "FIN",
+      "section": "CTL",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 283,
+        "2026Q2": 545,
+        "2026Q3": 817,
+        "2025Q3": 611
+      },
+      "note": "",
+      "formula": "مجموع أنواع المعاملات المدققة",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-CTL-08",
+      "name": "تدقيق عقود العقارات",
+      "dept": "FIN",
+      "section": "CTL",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "S",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 116,
+        "2026Q2": 207,
+        "2026Q3": 281,
+        "2025Q3": 268
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-CTL-09",
+      "name": "مراجعة ترسيات مشاريع الموازنة",
+      "dept": "FIN",
+      "section": "CTL",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "S",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 80,
+        "2026Q2": 158,
+        "2026Q3": 244,
+        "2025Q3": 149
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-CTL-10",
+      "name": "مراجعة عقود موازنة الوقف",
+      "dept": "FIN",
+      "section": "CTL",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "S",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 79,
+        "2026Q2": 153,
+        "2026Q3": 247,
+        "2025Q3": 169
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-CTL-11",
+      "name": "مراجعة تقارير الأوقاف بنظارة الغير",
+      "dept": "FIN",
+      "section": "CTL",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "S",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q2": 21,
+        "2026Q3": 21,
+        "2025Q3": 19
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-CTL-12",
+      "name": "مراجعة ترسيات وعقود المتبرعين للمساجد",
+      "dept": "FIN",
+      "section": "CTL",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "S",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": 8,
+        "2026Q2": 6,
+        "2026Q3": 24,
+        "2025Q3": 6
+      },
+      "note": "",
+      "formula": "",
+      "direction": "up",
+      "headline": false,
+      "obs": "8 في الربع الأول ثم 6 في الثاني؛ تراكمي ينقص.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-CTL-13",
+      "name": "إجمالي الرقابة المالية والتعاقدية",
+      "dept": "FIN",
+      "section": "CTL",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 1451,
+        "2026Q2": 3713,
+        "2026Q3": 5412,
+        "2025Q3": 5627
+      },
+      "note": "",
+      "formula": "المستندات المنجزة + التدقيق على العقود",
+      "direction": "up",
+      "headline": true,
+      "obs": "",
+      "cover": [
+        "dept"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ARC-01",
+      "name": "الخطابات الواردة الخارجية",
+      "dept": "FIN",
+      "section": "ARC",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المراسلات (G2G)",
+      "values": {
+        "2026Q1": 747,
+        "2026Q2": 1574,
+        "2026Q3": 2429,
+        "2025Q3": 2624
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ARC-02",
+      "name": "الخطابات الصادرة الخارجية",
+      "dept": "FIN",
+      "section": "ARC",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المراسلات (G2G)",
+      "values": {
+        "2026Q1": 176,
+        "2026Q2": 373,
+        "2026Q3": 590,
+        "2025Q3": 1179
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ARC-03",
+      "name": "النسخ الواردة لمكتب الأرشيف",
+      "dept": "FIN",
+      "section": "ARC",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المراسلات (G2G)",
+      "values": {
+        "2026Q1": 1000,
+        "2026Q2": 2271,
+        "2026Q3": 3492,
+        "2025Q3": 3026
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ARC-04",
+      "name": "التعاميم والقرارات",
+      "dept": "FIN",
+      "section": "ARC",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المراسلات (G2G)",
+      "values": {
+        "2026Q1": 25,
+        "2026Q2": 74,
+        "2026Q3": 99,
+        "2025Q3": 105
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ARC-05",
+      "name": "الإجراءات الواردة لمكتب الأرشيف",
+      "dept": "FIN",
+      "section": "ARC",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المراسلات (G2G)",
+      "values": {
+        "2026Q1": 102,
+        "2026Q2": 299,
+        "2026Q3": 384,
+        "2025Q3": 395
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ARC-06",
+      "name": "الضمانات البنكية وشيكات المناقصات",
+      "dept": "FIN",
+      "section": "ARC",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "A",
+      "system": "نظام المراسلات (G2G)",
+      "values": {
+        "2026Q1": 38,
+        "2026Q2": 111,
+        "2026Q3": 214,
+        "2025Q3": 96
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ARC-07",
+      "name": "حالة الربط بنظام المراسلات الحكومية (G2G)",
+      "dept": "FIN",
+      "section": "ARC",
+      "unit": "حالة",
+      "kind": "status",
+      "basis": "text",
+      "source": "M",
+      "system": "سجل القسم (إكسل / ورقي)",
+      "values": {
+        "2026Q1": "تم الدمج",
+        "2026Q2": "تم الدمج",
+        "2026Q3": "تم الدمج",
+        "2025Q3": "تم الدمج"
+      },
+      "note": "",
+      "formula": "",
+      "direction": "neutral",
+      "headline": false,
+      "obs": "كُتبت «2G2» في التقارير الثلاثة؛ والبطاقتان المعروضتان لهذا الربط متطابقتان.",
+      "cover": [],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    },
+    {
+      "code": "FIN-ARC-08",
+      "name": "إجمالي حركة الأرشيف المركزي",
+      "dept": "FIN",
+      "section": "ARC",
+      "unit": "عدد",
+      "kind": "count",
+      "basis": "ytd",
+      "source": "C",
+      "system": "محسوب في البرنامج",
+      "values": {
+        "2026Q1": 1948,
+        "2026Q2": 4292,
+        "2026Q3": 6610,
+        "2025Q3": 4150
+      },
+      "note": "",
+      "formula": "الوارد الخارجي + الصادر الخارجي + النسخ الواردة + التعاميم",
+      "direction": "neutral",
+      "headline": true,
+      "obs": "أرقام 2026 تطابق الصيغة تماماً، أما 4,150 لسنة 2025 فلا تطابق أي تركيبة من عناصر الصفحة 14.",
+      "cover": [
+        "dept"
+      ],
+      "seen": [
+        "2026Q1",
+        "2026Q2",
+        "2026Q3"
+      ]
+    }
+  ]
+}
